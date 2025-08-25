@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bitcoin Canada Quiz</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="min-screen">
+    <section id="step-landing" class="step step-landing">
+      <div class="container text-center space-y-24">
+        <div class="space-y-16">
+          <img src="./bitcoin-canada-logo.svg" alt="Bitcoin Canada" class="logo" />
+          <h1 class="h1">Bitcoin Canada: Smart Crypto Investing for Everyone</h1>
+          <p class="lead">
+            Discover how everyday Canadians are building wealth through smart crypto investing. Take our quick
+            assessment to see if you're ready to join them.
+          </p>
+        </div>
+        <button id="startBtn" class="btn btn-primary btn-lg">Start the Quiz</button>
+      </div>
+    </section>
+
+    <section id="step-quiz" class="step step-quiz hidden">
+      <div class="container">
+        <div class="progress">
+          <div class="progress-row">
+            <span id="progressLabel" class="muted small"></span>
+            <span id="progressPct" class="muted small"></span>
+          </div>
+          <div class="progress-track">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body space-y-16">
+            <div class="center">
+              <img src="./bitcoin-canada-logo.svg" alt="Bitcoin Canada" class="logo small" />
+            </div>
+
+            <div class="space-y-12">
+              <h2 id="questionText" class="h2 text-center"></h2>
+              <div class="qa-wrap">
+                <div class="qa-media center p-16">
+                  <img id="questionImage" src="./1.png" alt="Question illustration" class="graphic" />
+                </div>
+                <div class="qa-options">
+                  <div id="options" class="options space-y-8"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row spread pt-24">
+              <button id="prevBtn" class="btn btn-outline row gap-8" disabled>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                <span>Previous</span>
+              </button>
+              <button id="nextBtn" class="btn btn-primary row gap-8" disabled>
+                <span id="nextLabel">Next</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="step-lead" class="step step-lead hidden">
+      <div class="container narrow">
+        <div class="card accent">
+          <div class="card-body space-y-16">
+            <div class="center">
+              <img src="./bitcoin-canada-logo.svg" alt="Bitcoin Canada" class="logo small" />
+            </div>
+
+            <div class="text-center space-y-8">
+              <h2 class="h2">Looks like you're an excellent fit for this new opportunity!</h2>
+              <p class="muted">
+                We're now opening accounts to Bitcoin Canada, where smart Canadians are growing their wealth with our
+                automated crypto strategies.
+              </p>
+              <p class="muted small">To get started, we just need a few quick details to set up your free account.</p>
+            </div>
+
+            <form id="leadForm" class="space-y-8">
+              <input id="firstName" type="text" placeholder="First Name" required class="input" />
+              <input id="lastName" type="text" placeholder="Last Name" required class="input" />
+              <input id="email" type="email" placeholder="Email" required class="input" />
+              <input id="phone" type="tel" placeholder="Номер телефона" required class="input" inputmode="tel" autocomplete="tel" pattern="^\+?[0-9\s().-]{7,20}$" />
+              <button type="submit" class="btn btn-primary btn-lg w-100">Get My Free Account</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
